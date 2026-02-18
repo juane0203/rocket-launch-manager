@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rocket Launch Manager</title>
+</head>
+
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="logo">
+        <span class="text-accent">>_</span> GESTOR.COHETES
+      </div>
+      <div class="status-indicator">
+        <div class="status-dot"></div>
+        SISTEMA EN LÍNEA
+      </div>
+    </header>
+    <div class="main-container">
+      <aside class="sidebar">
+        <nav>
+          <!-- Navigation will be injected here or static -->
+          <button class="btn" style="width: 100%; text-align: left; margin-bottom: 8px;">Panel</button>
+          <button class="btn" style="width: 100%; text-align: left; opacity: 0.6;">Misiones</button>
+          <button class="btn" style="width: 100%; text-align: left; opacity: 0.6;">Cargas Útiles</button>
+        </nav>
+        <div style="margin-top: auto;">
+          <div class="panel" style="font-size: 0.7rem;">
+            <div>UBIC: US-CAPE</div>
+            <div>VIENTO: 12KT N</div>
+            <div>VIS: 10KM</div>
+          </div>
+        </div>
+      </aside>
+      <main class="content" id="main-content">
+        <!-- Content injected by JS -->
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
